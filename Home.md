@@ -13,12 +13,9 @@
 			<td>1</td>
 			<td>int	<i >spl_init_log</i>( char *<i >pathcfg</i>)</td>
 			<td>
-				<ol>
-					<li><i >pathcfg</i>: The path to configuring file.<br/><br/><image src="image/config.png"></image>
-					</li>
-				</ol>
+
 			</td>
-			<td style="color:green;">Yes</td>
+			<td >Yes</td>
 		</tr>		
 		<tr>
 			<td>2</td>
@@ -34,11 +31,11 @@
 					
 				</ol>
 			</td>
-			<td style="color:green;">Yes</td>
+			<td>Yes</td>
 		</tr>		
 		<tr>
 			<td>3</td>
-			<td>int <i style="color:brown;">spl_finish_log</i>()</td>
+			<td>int <i >spl_finish_log</i>()</td>
 			<td>
 				Finish log.
 			</td>
