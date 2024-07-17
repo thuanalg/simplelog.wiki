@@ -11,10 +11,10 @@
 		</tr>
 		<tr>
 			<td>1</td>
-			<td>int	<i style="color:brown;">spl_init_log</i>( char *<i style="color:gray;">pathcfg</i>)</td>
+			<td>int	<i >spl_init_log</i>( char *<i >pathcfg</i>)</td>
 			<td>
 				<ol>
-					<li><i style="color:gray;">pathcfg</i>: The path to configuring file.<br/><br/><image src="image/config.png"></image>
+					<li><i >pathcfg</i>: The path to configuring file.<br/><br/><image src="image/config.png"></image>
 					</li>
 				</ol>
 			</td>
@@ -22,10 +22,10 @@
 		</tr>		
 		<tr>
 			<td>2</td>
-			<td><i style="color:brown;">spllog</i>(<i style="color:gray;">level</i>, <i style="color:gray;">fmt</i>, ...)</td>
+			<td><i style="color:brown;">spllog</i>(<i >level</i>, <i >fmt</i>, ...)</td>
 			<td>
 				Level is:<br/>
-				<ol style="color:green;">
+				<ol >
 					<li>SPL_LOG_DEBUG	</li>
 					<li>SPL_LOG_INFO	</li>
 					<li>SPL_LOG_WARNING	</li>
@@ -42,7 +42,7 @@
 			<td>
 				Finish log.
 			</td>
-			<td style="color:green;">Yes</td>
+			<td >Yes</td>
 		</tr>		
 	</table>
 	</body>
