@@ -11,7 +11,7 @@
 		</tr>
 		<tr>
 			<td>1</td>
-			<td>int	<i >spl_init_log</i>( char *<i >pathcfg</i>)</td>
+			<td>int	spl_init_log</td>
 			<td>
 
 			</td>
@@ -19,23 +19,16 @@
 		</tr>		
 		<tr>
 			<td>2</td>
-			<td><i style="color:brown;">spllog</i>(<i >level</i>, <i >fmt</i>, ...)</td>
+			<td>spllog</td>
 			<td>
 				Level is:<br/>
-				<ol >
-					<li>SPL_LOG_DEBUG	</li>
-					<li>SPL_LOG_INFO	</li>
-					<li>SPL_LOG_WARNING	</li>
-					<li>SPL_LOG_ERROR	</li>
-					<li>SPL_LOG_FATAL	</li>
-					
-				</ol>
+
 			</td>
 			<td>Yes</td>
 		</tr>		
 		<tr>
 			<td>3</td>
-			<td>int <i >spl_finish_log</i>()</td>
+			<td>int spl_finish_log()</td>
 			<td>
 				Finish log.
 			</td>
